@@ -1,0 +1,4 @@
+# Tested versions are pinned in heads/requirements.txt; TransformerLens 4.x is required.
+-r heads/requirements.txt
+-r analysis/requirements.txt
+scipy>=1.11

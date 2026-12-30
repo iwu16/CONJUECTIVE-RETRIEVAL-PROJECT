@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model weights and caches (everyone downloads their own copy)
+*.safetensors
+*.bin
+*.pt
+*.pth
+hf_cache/
+
+# Secrets (API keys go in environment variables or .env)
+.env
+.env.*
+*.key
+secrets/
+
+# Cluster job logs
+slurm-*.out
+
+# Regenerable experiment outputs (large parquet)
+heads/runs/
+conj/sim_out/
+
+# Paper drafts and private notes stay out of the repository
+paper/
+drafts/
+*.tex
+*.bib
+NOTES.md
+PLAN.md
+CONTEXT.md
+*.local.md
+
+.DS_Store
